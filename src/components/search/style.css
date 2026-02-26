@@ -1,0 +1,39 @@
+.search-container{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-input-container{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    border: 1px solid rgba(0, 0, 0, 0.322);
+    height: 40px;
+    border-radius: 50px;
+}
+
+.search-input-image{
+    margin-right: 5px;
+}
+
+.search-input{
+    border: none;
+    height: 38px;
+    width: 90%;
+    font-size: 11pt;
+}
+
+.search-input:focus{
+    border: none;
+    outline: none;
+}
+
+.filter-icon{
+    border: 1px solid rgba(0, 0, 0, 0.322);
+    padding: 10px;
+    border-radius: 50%;
+}

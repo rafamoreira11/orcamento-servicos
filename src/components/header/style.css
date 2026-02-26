@@ -1,0 +1,38 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Roboto', sans-serif;
+    padding: 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.315);
+}
+
+.header-title{
+    font-size: 16pt;
+    color: #6A46EB;
+}
+
+.header-info{
+    font-size: 10pt;
+    opacity: 0.8;
+}
+
+.header-button{
+    display: flex;
+    align-items: center;
+    justify-content: space space-between;
+    padding: 10px;
+    background-color: #6A46EB;
+    color: white;
+    font-size: 12pt;
+    border: none;
+    border-radius: 10px;
+}
+
+
+
+.img-button{
+    background: transparent;
+    margin-right: 5px;
+    margin-left: -5px;
+}
